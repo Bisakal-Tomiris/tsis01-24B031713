@@ -1,10 +1,11 @@
-# Reflection (400-600 words)
+# 07. Engineering Reflection (Task #08)
 
-## From first prompt to launch
+Building and launching my trilingual personal portfolio (`https://bisakaltomiris.freedev.app`) for Software Engineering TSIS #01 demonstrated how structured software engineering practices turn rapid AI code generation into a reliable, verifiable product. At the beginning of the project, my main goal was simply to create an attractive personal page introducing my studies at KBTU, my school background at Daryn Specialized School in Shymkent, and my software and volunteer projects. However, analyzing the requirements baseline before generating code changed how I approached the entire implementation.
 
-## What I verified
+From the initial prompt to the final production release, the website evolved from a generic portfolio concept into a strictly structured static web application. During the requirements and content review stages, I defined clear privacy boundaries—omitting sensitive identifiers such as my phone number and residential address while highlighting verifiable academic coursework, GitHub repositories, and extracurricular leadership. In the design phase, I deliberately chose a pure HTML5, CSS3, and Vanilla JavaScript architecture without heavy front-end frameworks. When I generated the first version in Bolt.new, clicking the platform's built-in Publish button produced a `no build configuration` error because the project intentionally avoided Node.js and Vite build steps. Rather than adding unnecessary build complexity, I treated that limitation as validation of my architectural decision: downloading the clean static files (`index.html`, `style.css`, `script.js`) allowed direct deployment into InfinityFree's `htdocs/` directory with zero dependency overhead.
 
-## Remaining limitations
+Verification played a central role before and after launch. Locally and on the live HTTPS domain, I tested every language toggle (`KK`, `RU`, `EN`) to confirm that all visible interface labels, form validation messages, image `alt` descriptions, and the root `<html lang>` attribute updated consistently without untranslated fragments. I also inspected the DOM to verify all required `data-testid` and `data-section` attributes for automated browser checks, tested the layout at a `375px` mobile width in Safari Responsive Design Mode to confirm there was no horizontal scrolling, and completed a manual walkthrough with a classmate to catch any wording or navigation issues.
 
-## Next improvement
+Several practical limitations remain in version `v1.0`. First, because the site is purely static on free InfinityFree hosting, the contact form validates user input in all three languages in the browser but does not transmit emails to an external inbox. Second, all portfolio entries and translations are stored directly inside `script.js`, meaning content updates currently require editing source files and re-uploading them via File Manager.
 
+For the next iteration (`v1.1`), my highest-priority improvement would be integrating a lightweight, privacy-compliant serverless form endpoint (such as Formspree over HTTPS with spam protection) so visitors can send real messages without exposing my personal email address, alongside adding filterable project tags for web development, cybersecurity, and AR/VR coursework.

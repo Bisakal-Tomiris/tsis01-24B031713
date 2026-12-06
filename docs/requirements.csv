@@ -1,1 +1,27 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between KK RU and EN on every main page,high,1
+FR-02,FR,,Language switch dynamically updates visible UI text and HTML lang attribute,high,1
+FR-03,FR,,Website displays Introduction section with developer identity and role,high,1
+FR-04,FR,,Website displays Education section covering KBTU and Daryn Specialized School,high,1
+FR-05,FR,,Website displays Completed Subjects section with accurate course descriptions,medium,1
+FR-06,FR,,Website displays Extracurricular Activities and Achievements section,medium,1
+FR-07,FR,,Website displays Projects section with safe external GitHub links,high,1
+FR-08,FR,,Website displays Future Plans Contact section with validated form and Privacy statement,high,2
+NFR-01,NFR,,Layout renders cleanly at 375px mobile width with zero horizontal scrolling,high,1
+NFR-02,NFR,,All pages use UTF-8 encoding and render Kazakh and Cyrillic characters properly,high,1
+NFR-03,NFR,,All public URLs and external assets load strictly over HTTPS,high,2
+NFR-04,NFR,,Every image or SVG graphic includes descriptive alt text for accessibility,medium,2
+NFR-05,NFR,,No personal phone number home address grades or secrets are exposed publicly,high,1
+NFR-06,NFR,,Static files load without build dependencies and run cleanly on InfinityFree hosting,medium,2
+US-01,US,FR-01,As a visitor I want to switch the website to Kazakh so I can read content in my native language,high,1
+AC-01,AC,US-01,"Given the home page, When I click data-testid='lang-kk', Then all visible text switches to Kazakh and html lang becomes kk",high,1
+US-02,US,FR-01,As a visitor I want to switch the website to Russian so I can browse academic details in Russian,high,1
+AC-02,AC,US-02,"Given the home page, When I click data-testid='lang-ru', Then all visible text switches to Russian and html lang becomes ru",high,1
+US-03,US,FR-02,As a visitor I want to read the portfolio in English so I can evaluate international project work,high,1
+AC-03,AC,US-03,"Given the home page, When I click data-testid='lang-en', Then all visible text switches to English and html lang becomes en",high,1
+US-04,US,FR-04,As a recruiter I want to view education and completed KBTU courses to assess technical background,medium,1
+AC-04,AC,US-04,"Given the Education and Subjects sections, When I scroll or navigate to them, Then KBTU BSc Information Systems Daryn School and 4 completed subjects are visible",medium,1
+US-05,US,FR-07,As a reviewer I want to inspect completed software projects and open the public GitHub profile safely,high,1
+AC-05,AC,US-05,"Given the Projects section, When I click the GitHub profile link, Then it opens https://github.com/Bisakal-Tomiris over HTTPS without exposing private repositories",high,1
+US-06,US,FR-08,As a visitor I want to send a message via the contact form with clear validation feedback,medium,2
+AC-06,AC,US-06,"Given the Contact form, When I submit empty or invalid fields, Then localized validation messages appear in the currently selected language",medium,2

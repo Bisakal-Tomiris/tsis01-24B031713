@@ -1,0 +1,20 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as index.html (DOM)
+    participant JS as script.js (i18n & Validator)
+    participant Storage as Browser localStorage
+
+    Visitor->>UI: Click language button (data-testid="lang-kk")
+    UI->>JS: Trigger setLanguage("kk")
+    JS->>UI: Update document.documentElement.lang = "kk"
+    JS->>UI: Replace all [data-i18n] text & alt attributes
+    JS->>Storage: Save preferred language ("kk")
+    UI-->>Visitor: Render complete Kazakh interface
+
+    Visitor->>UI: Submit Contact Form
+    UI->>JS: Validate name, email, message
+    alt Invalid input
+        JS-->>UI: Display localized error in current language
+    else Valid input
+        JS-->>UI: Display localized confirmation message
+    end

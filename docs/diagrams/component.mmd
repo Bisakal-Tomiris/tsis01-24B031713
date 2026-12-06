@@ -1,0 +1,12 @@
+graph TD
+    subgraph InfinityFree HTTPS Host [bisakaltomiris.freedev.app]
+        HTML[src/index.html<br/>8 Semantic Sections & data-testid Markers]
+        CSS[src/style.css<br/>Responsive 375px Grid & Theme Tokens]
+        JS[src/script.js<br/>KK/RU/EN Dictionary & Form Validation]
+    end
+
+    Browser[Visitor Web Browser] -->|HTTPS GET| HTML
+    HTML --> CSS
+    HTML --> JS
+    JS <-->|Read/Write Lang & Theme| LS[(Browser localStorage)]
+    HTML -.->|External HTTPS Link| GH[GitHub: Bisakal-Tomiris]

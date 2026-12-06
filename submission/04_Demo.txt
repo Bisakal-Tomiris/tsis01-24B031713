@@ -1,4 +1,4 @@
-URL: https://
+URL: https://bisakaltomiris.freedev.app
 Commit: v1.0
 Test credentials: see submission form / not required
-Known limitations:
+Known limitations: Contact form validates input client-side in KK/RU/EN without an external email server backend; hosted on free InfinityFree subdomain.

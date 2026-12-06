@@ -1,0 +1,37 @@
+Create a clean, responsive personal portfolio website using ONLY pure static HTML5, CSS3, and Vanilla JavaScript (no React, no Vite, no Node build step — just index.html, style.css, and script.js ready for static hosting).
+Design & UX:
+Minimalist, modern academic & developer aesthetic inspired by Andrej Karpathy and Mihail Eric (clean typography, subtle cards, light/dark mode or clean light theme, smooth scroll, responsive mobile menu).
+Must work cleanly on 375px mobile screens with zero horizontal scrolling.
+Include <meta charset="utf-8">, viewport meta tag, and a meaningful <title>.
+Strict Automated Testing Attributes (CRITICAL):
+Language switcher buttons MUST be visible on every main page/header and have exact attributes:
+<button data-testid="lang-kk">KK</button>
+<button data-testid="lang-ru">RU</button>
+<button data-testid="lang-en">EN</button>
+If placed inside a mobile menu on small screens, the mobile menu toggle button MUST have data-testid="menu".
+Clicking a language button MUST dynamically translate ALL visible text on the page (navigation, headings, descriptions, buttons, footer) into Kazakh (kk), Russian (ru), or English (en) AND update the document tag: document.documentElement.lang = 'kk' | 'ru' | 'en'.
+Each of the 8 required content sections MUST have the exact attribute data-section="...":
+Every <img> tag must have a meaningful alt attribute (use clean SVG avatars/icons or inline placeholders so there are zero broken images).
+Content to translate accurately into ALL THREE languages (Kazakh, Russian, English):
+Name: Bisakal Tomiris (Бисакал Томирис)
+Intro: Information Systems & Software Engineering student at KBTU (Almaty), content creator, and student volunteer lead passionate about full-stack development, AR/VR, and digital media.
+Education:
+Kazakh-British Technical University (KBTU), Almaty — BSc in Information Systems / Software Engineering.
+Daryn Specialized School (Школа «Дарын»), Shymkent — Secondary Education.
+Completed Subjects:
+Object-Oriented Programming (Java, UML architecture, design patterns).
+Web Development (Angular, TypeScript, Django, PostgreSQL, REST APIs).
+Computer Networks & Cybersecurity (Wireshark, Linux CLI, Cisco Packet Tracer, OWASP basics).
+AR/VR Development (Unity, AR Foundation, Universal Render Pipeline).
+Extracurricular Activities & Achievements:
+PR & SMM Manager and project lead in a KBTU student charity volunteer organization (organizing charity drives and campus events like Jana Tolqyn).
+Content Creator for Kazakh publishing brand Tarmaqtar & Tarmaqtar Kids (visual design in Figma, video storytelling, audio poetry).
+Learning Korean language (Sejong Korean 1) and writing original poetry in Kazakh and Russian.
+Projects:
+FamilyCalendar — Full-stack shared calendar and memory-sharing web app (Angular, TypeScript, Django, PostgreSQL, MinIO).
+Smart Campus Room Availability Checker — Campus classroom tracking web application.
+OOP University Management System — Java console-based research-oriented university management system (GitHub: https://github.com/Bisakal-Tomiris).
+Mobile AR/VR Interactive Scenes — Unity AR Foundation & VR UI prototypes.
+Future Plans: Graduate from KBTU with strong software engineering and product design skills, build impactful edtech and creative tech products in Kazakhstan, and grow as a full-stack and AI-integrated developer.
+Contact: Public GitHub link (https://github.com/Bisakal-Tomiris) and a clean interactive contact message form (with JS validation messages translated in all 3 languages). Do NOT include any phone number or home address.
+Privacy Statement: Short notice explaining that no personal visitor data is collected, sold, or stored on external servers, and only public academic/project details are shared.

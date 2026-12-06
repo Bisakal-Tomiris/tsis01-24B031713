@@ -1,0 +1,23 @@
+I'll build a pure static trilingual portfolio (index.html, style.css, script.js) — no frameworks, ready for static hosting.
+
+Now the stylesheet.
+
+Now the translation dictionary and interaction script.
+
+Let me fix a few Kazakh spelling slips in the dictionary.
+
+Now let me verify the structure — checking that all 8 sections have the required attributes and the JS has no syntax errors.
+
+All translation keys used in the HTML exist in the dictionary. Done — the portfolio is ready.
+
+Your portfolio is complete as three plain static files: `index.html`, `style.css`, and `script.js` — no frameworks, no build step, ready to upload to any static host.
+
+What you get:
+
+- **Three languages (KK / RU / EN)** — the KK, RU, EN buttons are always visible in the header, even on mobile (no hidden menu needed). Clicking one instantly rewrites every piece of text on the page — navigation, headings, descriptions, form labels, validation messages, footer — and also translates the image's alt text. Your choice is remembered between visits, and the page's language tag updates for search engines and screen readers.
+- **All 8 required sections**, each tagged for automated testing: intro, education, subjects, activities, projects, future plans, contact, and privacy. The GitHub link appears in both Projects and Contact. No phone number or home address anywhere.
+- **Contact form with trilingual validation** — friendly messages in Kazakh, Russian, or English if the name, email, or message is missing or invalid, plus a thank-you confirmation. It runs entirely in the browser and stores nothing.
+- **Karpathy-style minimal design** — clean serif headings, subtle cards, dark/light toggle, gentle scroll-in animations, and a hamburger menu on phones. Everything is avatar/icon SVGs, so there are zero broken images, and the layout fits a 375px screen with no horizontal scrolling.
+- **Privacy statement** confirming no visitor data is collected or stored externally.
+
+One note: the site has no backend at all by design — the contact form validates and confirms but doesn't send email anywhere. If you'd like real message delivery later, that would need a small form service or a serverless function; just ask.
